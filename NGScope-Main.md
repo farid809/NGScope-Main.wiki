@@ -2,7 +2,8 @@ building a CRUD Angular 4 web application that supports to the REST service. We 
 
 
 # Project Structure:
-
+[NGScope - Project Organization](https://github.com/farid809/NGScope-Main/wiki/NGScope-Main)
+[NGScope Week1](https://github.com/farid809/NGScope-1/wiki)
 # Project Architecture:
 Tags: SPA, CRUD, MultiTier
 1.  Angular 4
